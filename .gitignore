@@ -1,0 +1,5 @@
+.env
+.DS_Store
+
+# Local n8n backup exports (optional — uncomment if you don’t want backups in git)
+# workflows/*.json
